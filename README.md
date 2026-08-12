@@ -4,8 +4,8 @@ Replaces default Illuminate\Bus\DatabaseBatchRepository with implementation base
 
 ## Requirements:
 
-* php 8
-* laravel 8
+* php 8.2+
+* laravel 12 or 13
 * phpredis or predis
 
 ## Installation
